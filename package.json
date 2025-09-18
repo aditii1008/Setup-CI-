@@ -1,0 +1,13 @@
+{
+  "name": "webautomationtools",
+  "version": "1.0.0",
+  "description": "We are goinh to learn playwright",
+  "main": "index.js",
+  "scripts": {},
+  "author": "Aditi",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2"
+  }
+}

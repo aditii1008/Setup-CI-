@@ -1,0 +1,46 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.goto('https://apply.mykaleidoscope.com/program/sdet-test-scholarship');
+  await page.getByRole('button', { name: 'Log In to Apply' }).click();
+  await page.getByRole('textbox', { name: 'Email Address' }).click();
+  await page.getByRole('textbox', { name: 'Email Address' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Email Address' }).fill('BHJSJH');
+  await page.getByRole('textbox', { name: 'Email Address' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Email Address' }).fill('BHJSJHagsj@gmail.com');
+  await page.getByRole('button', { name: 'Next' }).click();
+  await page.getByRole('textbox', { name: 'First Name' }).click();
+  await page.getByRole('textbox', { name: 'First Name' }).fill('Afcshgvbh');
+  await page.getByRole('textbox', { name: 'Last Name' }).click();
+  await page.getByRole('textbox', { name: 'Last Name' }).fill('hjshjkwhs');
+  await page.getByRole('textbox', { name: '1 (702) 123-' }).click();
+  await page.getByRole('textbox', { name: 'Last Name' }).fill('hjshjkwhsh');
+  await page.getByRole('textbox', { name: '1 (702) 123-' }).fill('+1y');
+  await page.getByRole('textbox', { name: '1 (702) 123-' }).click();
+  await page.getByRole('textbox', { name: '1 (702) 123-' }).fill('+1 (647) 649-82594');
+  await page.getByRole('textbox', { name: 'Create a Password' }).click();
+  await page.getByRole('textbox', { name: 'Create a Password' }).fill('Kanieeg@12344');
+  await page.getByRole('checkbox', { name: 'I confirm that I am at least' }).check();
+  await page.getByRole('button', { name: 'Submit' }).click();
+  await page.goto('https://apply.mykaleidoscope.com/program/a0DTP00000H3PUy2AN/application/start');
+  await page.getByRole('textbox', { name: 'Street Address', exact: true }).click();
+  await page.getByRole('textbox', { name: 'Street Address', exact: true }).fill('hjhdjqwgeuqgnmb');
+  await page.getByRole('textbox', { name: 'Additional Street Address' }).click();
+  await page.getByRole('textbox', { name: 'Additional Street Address' }).fill('0983klhsk');
+  await page.getByRole('textbox', { name: 'State (Full)' }).click();
+  await page.getByRole('option', { name: 'Alaska' }).click();
+  await page.getByRole('textbox', { name: 'City' }).click();
+  await page.getByRole('textbox', { name: 'City' }).fill('wdgyutduygd');
+  await page.getByRole('textbox', { name: 'Zip Code' }).click();
+  await page.getByRole('textbox', { name: 'Zip Code' }).fill('637378');
+  await page.getByRole('textbox', { name: 'Country' }).click();
+  await page.getByRole('option', { name: 'Angola' }).click();
+  await page.locator('div').filter({ hasText: /^Next Page$/ }).nth(1).click();
+  await page.getByRole('button', { name: 'Open Intercom Messenger' }).click();
+  await page.locator('iframe[name="intercom-messenger-frame"]').contentFrame().getByTestId('close-button').click();
+  await page.getByRole('textbox', { name: 'Country' }).click();
+  await page.getByRole('option', { name: 'Afghanistan' }).click();
+  await page.getByRole('main').locator('div').filter({ hasText: 'Lets get to know you!Please' }).first().click();
+  await page.getByRole('textbox', { name: 'Street Address', exact: true }).click();
+   
+});
